@@ -1,0 +1,9 @@
+{
+    "id": "fading-background",
+    "name": "Fading Background",
+    "version": "0.0.1",
+    "minAppVersion": "0.15.0",
+    "description": "Adds a vertically fading background image to editor panels",
+    "author": "Troy Melhase",
+    "isDesktopOnly": false
+}

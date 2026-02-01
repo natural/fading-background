@@ -1,0 +1,16 @@
+{
+  "name": "fading-background",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.8.1",
+    "obsidian": "^1.10.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "build": "bun build main.ts --outfile main.js --target node --format cjs --external obsidian",
+    "dev": "bun build main.ts --outfile main.js --target node --format cjs --external obsidian --watch"
+  }
+}
